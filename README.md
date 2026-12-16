@@ -1,30 +1,23 @@
-# Vinicius Medeiros
+# Olá, eu sou o Vinicius! 😄
 
-Especialista em SEO e GEO (Generative Engine Optimization) na Hagens, agência de marketing digital em Campinas, SP.
+## 🧑‍💻 Sobre mim
 
-Crio estratégias para aumentar a visibilidade de marcas nos buscadores tradicionais e nas plataformas de IA, como Google AI Overviews, ChatGPT, Gemini, Claude e Perplexity.
+🔹 Especialista em SEO e GEO na Hagens, em Campinas, SP  
+🔹 SEO técnico, on-page, conteúdo e CRO  
+🔹 GEO e AI Search: marcas visíveis no Google AI Overviews, ChatGPT, Gemini, Claude e Perplexity  
+🔹 Automações com IA usando Claude e Claude Code para escalar análises de SEO  
+🔹 MBA em Inteligência Competitiva e Inovação em Marketing
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vinicius--medeiros--seo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-medeiros-seo/)
+## 💼 Experiência
 
-## O que eu faço
+🔹 **Hagens** · Especialista em SEO e GEO · 2024 até hoje  
+🔹 **RGB Comunicação** · Analista de SEO · 2022 a 2024  
+🔹 **MMT Mídia** · Estágio em Performance SEO · 2021 a 2022
 
-- SEO técnico: rastreabilidade, indexação, Core Web Vitals, arquitetura da informação e dados estruturados
-- SEO on-page e conteúdo: pesquisa de palavras-chave, intenção de busca e briefings
-- GEO e AI Search: otimização semântica, entidades e preparo de sites para agentes de IA
-- CRO: análise do comportamento do usuário para apoiar decisões de layout
-- Automação com IA: fluxos e ferramentas com Claude e Claude Code para escalar análises de SEO
+## 🛠️ Ferramentas
 
-## Experiência
+🔹 Google Search Console · GA4 · Semrush · Screaming Frog · Looker Studio · Microsoft Clarity
 
-- **Hagens** · Especialista em SEO e GEO · 2024 até hoje. Estratégias de SEO e GEO para empresas de tecnologia, fintech, indústria, varejo e e-commerce.
-- **RGB Comunicação** · Analista de SEO · 2022 a 2024
-- **MMT Mídia** · Estágio em Performance SEO · 2021 a 2022
+## 📫 Contato
 
-## Formação
-
-- MBA em Inteligência Competitiva e Inovação em Marketing · Anhanguera
-- Tecnólogo em Marketing · UNIP
-
-## Ferramentas do dia a dia
-
-Google Search Console · GA4 · Semrush · Screaming Frog · Looker Studio · Microsoft Clarity
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-medeiros-seo/)
