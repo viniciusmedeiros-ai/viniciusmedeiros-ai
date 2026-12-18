@@ -6,7 +6,6 @@
 🔹 SEO técnico, on-page, conteúdo e CRO  
 🔹 GEO e AI Search: marcas visíveis no Google AI Overviews, ChatGPT, Gemini, Claude e Perplexity  
 🔹 Automações com IA usando Claude para escalar análises de SEO  
-🔹 MBA em Inteligência Competitiva e Inovação em Marketing
 
 ## 🛠️ Ferramentas
 
